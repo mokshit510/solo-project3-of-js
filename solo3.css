@@ -1,0 +1,86 @@
+:root {
+    --primary-purple: #6943FF;
+    --bg-dark: #1F2937;
+    --card-bg: #273549;
+    --white: #FFFFFF;
+    --gray-text: #B295FF; /* For subtitles if needed */
+}
+
+body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    background-color: #f4f4f4; /* Subtle contrast for the app container */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    width: 400px;
+    background-color: var(--bg-dark);
+    text-align: center;
+}
+
+/* Header Styles */
+.header {
+    background-color: var(--primary-purple);
+    padding: 30px;
+    color: var(--white);
+}
+
+.header-title {
+    font-size: 20px;
+    margin-bottom: 25px;
+}
+
+#input-el {
+    background: transparent;
+    border: 2px solid var(--gray-text);
+    border-radius: 5px;
+    width: 100px;
+    height: 60px;
+    color: var(--white);
+    font-size: 40px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+#convert-btn {
+    display: block;
+    margin: 0 auto;
+    padding: 10px 25px;
+    background-color: var(--white);
+    border: none;
+    border-radius: 5px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+/* Results Section */
+.results-container {
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.result-card {
+    background-color: var(--card-bg);
+    padding: 20px;
+    border-radius: 5px;
+}
+
+.result-card h3 {
+    color: #CCC1FF; /* Light purple for labels */
+    font-size: 16px;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.result-card p {
+    color: var(--white);
+    font-size: 14px;
+    margin: 0;
+}
